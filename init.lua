@@ -1,4 +1,7 @@
 vim.lsp.enable({
+  "go",
+  "roc",
+  "glean",
   "zig",
   "c3c",
 	"clangd",
